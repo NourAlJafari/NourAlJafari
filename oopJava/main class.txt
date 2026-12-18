@@ -1,0 +1,26 @@
+
+package newpackage;
+
+ import java.util.Scanner;
+
+public class main {
+   
+
+    public static void main(String[] args) {
+        
+        Scanner in=new Scanner (System .in);
+        
+              elevator arr[] = new elevator[4];
+        for (int i = 0; i < arr.length; i++) {
+            arr[i]=new elevator();
+            System.out.println("elevator "+(i+1));
+            System.out.print("enter the floor : ");
+            arr[i].setFloors(in.nextInt());
+            System.out.print("enter the speed: ");
+            arr[i].setSpeed(in.next().charAt(0));
+            System.out.println(arr[i].SpeedCost());
+            System.out.println(arr[i].FloorCost());
+            System.out.println(arr[i].Totalcost());
+        }
+    }
+}
